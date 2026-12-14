@@ -1,0 +1,7 @@
+/app/build/
+/.gradle/
+/Unique-Select-Phone-*.apk
+*.apk.idsig
+!releases/**/*.apk
+!releases/**/*.apk.idsig
+.DS_Store
